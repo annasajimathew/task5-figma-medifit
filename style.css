@@ -1,0 +1,313 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #4a2f1e;
+  background: #f8f3f0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+/* Navbar Styling */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background-color: #d1a888;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 1.8rem;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #4a2f1e;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #f3f1f0;
+}
+
+.icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.icons a {
+  color: #4a2f1e;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+
+.icons a:hover {
+  color: #8b5e3c;
+}
+
+/* home */
+.home {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3rem 2rem;
+}
+
+.home-text {
+  max-width: 50%;
+}
+
+.home-text h1 {
+  font-size: 2.8rem;
+  margin-bottom: 1rem;
+}
+
+.home-text p {
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+}
+
+.home-text button {
+  padding: 0.9rem 2rem;
+  background-color: #8b5e3c;
+  color: #fff;
+  border: none;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  border: solid black;
+  
+}
+
+.home-text button:hover {
+  background-color: #6e4628;
+  border: solid burlywood;
+}
+
+.home-image img {
+  width: 100%;
+  max-width: 500px;
+  object-fit: cover;
+}
+
+
+/* Categories Section */
+
+.categories {
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.categories h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.category-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.category-card {
+  background: #fff;
+  padding: 1.5rem;
+  width: 140px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-card i {
+  font-size: 2rem;
+  margin-bottom: 0.8rem;
+  color: #8b5e3c;
+}
+
+.category-card p {
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.category-card span {
+  font-size: 0.9rem;
+  color: #6a4e3a;
+}
+
+
+/* Why Choose Us Section */
+
+.why-choose {
+  background-color: #f8f3f0;
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.why-choose h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: #8b5e3c;
+}
+
+.choose-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.choose-card {
+  background: #fff;
+  padding: 2rem 1rem;
+  width: 220px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+  cursor: default;
+}
+
+.choose-card:hover {
+  transform: translateY(-5px);
+}
+
+.choose-card i {
+  font-size: 2.5rem;
+  color: #8b5e3c;
+  margin-bottom: 1rem;
+}
+
+.choose-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.8rem;
+  color: #4a2f1e;
+}
+
+.choose-card p {
+  font-size: 0.95rem;
+  color: #6a4e3a;
+  line-height: 1.4;
+}
+
+/* footer */
+.footer {
+  width: 100%;
+  background-color: #d1a888;
+  color: #4a2f1e;
+  padding: 3rem 2rem 1.5rem;
+  margin-top: 3rem;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.footer-section p {
+  max-width: 250px;
+  line-height: 1.4;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li {
+  margin-bottom: 0.6rem;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: #4a2f1e;
+  transition: color .2s;
+}
+
+.footer-section ul li a:hover {
+  color: #8b5e3c;
+}
+
+.footer-icons a {
+  color: #4a2f1e;
+  margin-right: 1rem;
+  font-size: 1.3rem;
+  transition: color .2s;
+}
+
+.footer-icons a:hover {
+  color: #8b5e3c;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  border-top: 1px solid rgba(0,0,0,0.2);
+  padding-top: 1rem;
+}
+
+/* responsivr */
+@media (max-width: 768px) {
+
+  .home {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .home-text, .home-image {
+    max-width: 100%;
+  }
+
+  .nav-links {
+    display: none; /* Can replace with hamburger menu */
+  }
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .choose-card {
+    width: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-list {
+    gap: 1rem;
+  }
+
+  .category-card {
+    width: 120px;
+    padding: 1.2rem;
+  }
+
+  .choose-card {
+    width: 140px;
+    padding: 1.5rem 1rem;
+  }
+}
